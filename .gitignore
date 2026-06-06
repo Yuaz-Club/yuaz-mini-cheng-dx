@@ -1,0 +1,33 @@
+# 训练检查点（含优化器状态，太大不上传）
+checkpoints/
+*.pth
+
+# 但允许 quantized/ 下的纯权重文件
+!yuaz-1b-fp32.pth
+!yuaz-1b-fp16.pth
+!yuaz-1b-int8.pth
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# 发布说明（不上传）
+PUBLISH.md
